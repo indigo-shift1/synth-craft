@@ -1,0 +1,2 @@
+-- synth-craft — minimal Lua helper module
+-- Author: @indigo-shift1
